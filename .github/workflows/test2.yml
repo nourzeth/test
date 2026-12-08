@@ -1,0 +1,15 @@
+name: Yaxshi workflow
+
+on:
+  push:
+    branches:
+    - main
+    - release/*
+    
+jobs:
+  job-nomi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Hi" >> 1.txt
+          data >> 1.txt
