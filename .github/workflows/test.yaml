@@ -1,0 +1,9 @@
+name: My workflows
+
+on: push
+
+jobs:
+  yaxshi_job:
+    runs-on: ubuntu-latest
+    steps: 
+      - run: echo "Hello, World!"
