@@ -1,19 +1,14 @@
 name: Test3 workflows
 
 on:
-  push:
-    branches: 
-      - main
-      - zur
+ push:
+  branches: 
+     - main
+     - zur
 
-  label:
+ label:
     types: 
     - created
-
- page_build:
-
- schedule:
- - cron: "0 9-18:00 * * 1-5"
 
 jobs:
   nomi:
