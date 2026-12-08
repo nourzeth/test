@@ -11,5 +11,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "Hi" >> 1.txt
+          echo "Hi" 
           data >> 1.txt
