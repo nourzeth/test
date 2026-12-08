@@ -10,6 +10,5 @@ jobs:
   job-nomi:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          echo "Hi" 
-          data >> 1.txt
+      - run: echo "Hi" 
+      - run: data
