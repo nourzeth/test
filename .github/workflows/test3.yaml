@@ -1,20 +1,11 @@
-name: Test3 workflows
-
 on:
- push:
-  branches: 
-     - main
-     - zur
-
- label:
-    types: 
-    - created
+  workflow_dispatch:
 
 jobs:
-  nomi:
-  runs-on: ubuntu-latest
+  manual_job:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Workflow qo'lda ishga tushirildi!"
 
-  steps:
-   - run: echo "Good!"
 
-
+    
